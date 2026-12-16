@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "allowJs": false,
+        "allowSyntheticDefaultImports": true,
+        "emitDecoratorMetadata": false,
+        "experimentalDecorators": false,
+        "jsx": "react",
+        "lib": ["esnext", "dom", "es2018.promise"],
+        "module": "esnext",
+        "moduleResolution": "node",
+        "noImplicitAny": true,
+        "noUnusedLocals": false,
+        "noUnusedParameters": true,
+        "sourceMap": false,
+        "strict": true,
+        "strictBindCallApply": true,
+        "strictNullChecks": false,
+        "strictPropertyInitialization": true,
+        "target": "esnext",
+        "traceResolution": false
+    }
+}
